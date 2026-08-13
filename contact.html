@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Name | Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Sticky Navigation (CSS-only Mobile Menu) -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <img src="Finatics Logo.jpeg" alt="Club Logo" class="logo" style="width: 50px;">
+                <span class="club-name">Finatics</span>
+            </div>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="events.html">Events</a>
+                <a href="team.html">Team</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: linear-gradient(90deg, #101930 0%, #1B4297 100%);">
+        <div class="banner-content glass-panel">
+            <h1>Get in Touch</h1>
+            <p>Have questions or want to Join us? </p>
+        </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Contact Information & Office Hours -->
+                <div class="contact-info">
+                    <div class="section-header left-align">
+                        <h2>Contact Information</h2>
+                        <div class="underline"></div>
+                    </div>
+                    <p class="contact-desc">Reach out to us through any of the channels below. We aim to respond to all inquiries within 24-48 hours.</p>
+                    
+                    <div class="info-cards">
+                        <div class="info-card glass-panel">
+                            <div class="info-icon">📍</div>
+                            <div class="info-details">
+                                <h4>College Address</h4>
+                                <p>GF04, Ground Floor, K3 Block <br>Amity School of Business<br>Amity University Noida</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card glass-panel">
+                            <div class="info-icon">📧</div>
+                            <div class="info-details">
+                                <h4>Email Us</h4>
+                                <p>finaticsasb@amity.edu</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="office-hours glass-card">
+                        <h3>Office Hours</h3>
+                        <ul>
+                            <li><span>Monday - Friday:</span> <span>10:00 AM - 04:00 PM</span></li>
+                            <li><span>Saturday - Sunday:</span> <span class="closed">Closed</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper glass-card">
+                    <h3>Send us a Message</h3>
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@university.edu" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Cards -->
+    <section class="social-section section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Connect Globally</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="social-cards-grid">
+                <a href="https://instagram.com/finatics.asb/" class="social-box glass-card instagram">
+                    <div class="social-icon">IG</div>
+                    <h4>Instagram</h4>
+                    <p>@finatics.asb</p>
+                </a>
+                <a href="#" class="social-box glass-card linkedin">
+                    <div class="social-icon">IN</div>
+                    <h4>LinkedIn</h4>
+                    <p>Finatics: <br>The Finance Club</p>
+                </a>
+                <a href="#" class="social-box glass-card youtube">
+                    <div class="social-icon">YT</div>
+                    <h4>YouTube</h4>
+                    <p>Club Name Channel</p>
+                </a>
+                <a href="mailto:#" class="social-box glass-card email">
+                    <div class="social-icon">EM</div>
+                    <h4>Email</h4>
+                    <p>finaticsasb@amity.edu</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Map & FAQ Section -->
+    <section class="map-faq-section section-padding">
+        <div class="container map-faq-grid">
+            
+            <!-- Map Placeholder -->
+            <div class="map-container glass-card">
+                <h3>Find Us on Campus</h3>
+                <div class="map-placeholder">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3034.748501552121!2d77.3331117!3d28.5459634!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce553b16bb347%3A0x656a4333181a7177!2sAmity%20School%20of%20Business%20(ASB)_K-3%2C%20Block!5e1!3m2!1sen!2sin!4v1786629298587!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div class="faq-container">
+                <div class="section-header left-align">
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="faq-list">
+                    <details class="faq-item glass-panel" open>
+                        <summary>How can I join the club?</summary>
+                        <div class="faq-content">
+                            <p>Email us at finaticsasb@amity.edu</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq-item glass-panel">
+                        <summary>Are there any membership fees?</summary>
+                        <div class="faq-content">
+                            <p>No, there are no membership fees.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq-item glass-panel">
+                        <summary>Can students from non-technical departments join?</summary>
+                        <div class="faq-content">
+                            <p>Absolutely! We welcome students from all departments. We have various wings like marketing, design, anchoring, Tech-IT and creative where diverse skills are highly valued.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="faq-item glass-panel">
+                        <summary>How often are meetings held?</summary>
+                        <div class="faq-content">
+                            <p>Meetings are held every Month.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Standard Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo-wrapper">
+                    <img src="https://placehold.co/40x40" alt="Club Logo" class="footer-logo">
+                    <h3>Club Name</h3>
+                </div>
+                <p>Empowering the leaders of tomorrow through innovation and collaboration.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="team.html">Team</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-social">
+                <h4>Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="#" class="icon">IG</a>
+                    <a href="#" class="icon">IN</a>
+                    <a href="#" class="icon">YT</a>
+                    <a href="#" class="icon">GM</a>
+                    <a href="#" class="icon">EM</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Club Name. All Rights Reserved.</p>
+            <p class="designer">Designed by Club</p>
+        </div>
+    </footer>
+
+</body>
+</html>
