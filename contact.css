@@ -609,3 +609,26 @@ img { max-width: 100%; height: auto; display: block; }
     .footer-brand p { margin: 0 auto; }
     .social-icons { justify-content: center; }
 }
+
+/* ==========================================================================
+   Responsive Fixes for Google Embeds (Forms & Maps)
+   ========================================================================== */
+iframe {
+    max-width: 100%;
+    width: 100% !important;
+    border: none;
+}
+
+/* Specific fix if you placed the Google Map iframe inside the map-placeholder */
+.map-placeholder iframe {
+    width: 100% !important;
+    height: 400px !important; /* Matches the original placeholder height */
+    border-radius: 12px;
+}
+
+/* Ensure the contact form wrapper handles the embed properly on mobile */
+@media (max-width: 480px) {
+    .contact-form-wrapper {
+        padding: 1rem; /* Reduce padding on mobile so the form has more room */
+    }
+}

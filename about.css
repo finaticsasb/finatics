@@ -286,6 +286,7 @@ img {
     font-size: 1.1rem;
     color: var(--text-muted);
     margin-bottom: 1.5rem;
+    text-align: justify;
 }
 
 .rounded-image {
@@ -343,7 +344,7 @@ img {
 }
 
 .objective-list {
-    text-align: left;
+    text-align: center;
     margin-top: 1rem;
     color: var(--text-muted);
 }
