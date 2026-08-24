@@ -632,3 +632,37 @@ iframe {
         padding: 1rem; /* Reduce padding on mobile so the form has more room */
     }
 }
+.fa-linkedin-in { color: #0A66C2; }
+.fa-instagram { color: #E4405F; }
+.fa-envelope { color: #EA4335; }
+.fa-youtube { color: #FF0000; }
+.social-icon2 .fa-linkedin-in { color: #ffffff; }
+.social-icon2 .fa-instagram { color: #ffffff; }
+.social-icon2 .fa-envelope { color: #ffffff; }
+.social-icon2 .fa-youtube { color: #ffffff; }
+
+.social-icon2 {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-light);
+    transition: var(--transition);
+}
+    .social-icon2 { justify-content: center; }
+.social-icon2 { display: flex; gap: 1rem; }
+.social-icon2 .icon {
+    width: 40px; height: 40px; background: rgba(255,255,255,0.1);
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 50%; color: var(--text-light); font-weight: 600; font-size: 0.8rem;
+}
+.social-icon2 .icon:hover { background: var(--primary); transform: translateY(-3px); }
+.instagram .social-icon2 { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+.linkedin .social-icon2 { background: #0077b5; }
+.youtube .social-icon2 { background: #ff0000; }
+.email .social-icon2 { background: var(--primary); }
